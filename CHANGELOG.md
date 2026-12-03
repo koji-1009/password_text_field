@@ -1,3 +1,11 @@
+## 4.0.0
+
+* **Breaking**: Migrate from `package:flutter/material.dart` to `package:material_ui`
+  * Apps must use `package:material_ui/material_ui.dart` (`MaterialApp`, `Scaffold`, etc.)
+  * Under a `MaterialApp` from `package:flutter/material.dart`, `PasswordTextField` and `PasswordTextFormField` throw `No Material widget found`
+* Flutter 3.50.0
+* Dart 3.14.0
+
 ## 3.1.0
 
 * Fix hot reload issue

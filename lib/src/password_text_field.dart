@@ -1,8 +1,8 @@
 import 'dart:ui' as ui show BoxHeightStyle, BoxWidthStyle;
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// [PasswordTextField] is a [TextField] that manages the toggle of obscure.
 /// If you want to see the details of the API, check the [TextField].
