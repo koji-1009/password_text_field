@@ -348,6 +348,7 @@ class _PasswordTextFormFieldState extends State<PasswordTextFormField> {
   Widget build(BuildContext context) {
     return TextFormField(
       key: widget.key,
+      groupId: widget.groupId,
       controller: widget.controller,
       initialValue: widget.initialValue,
       focusNode: widget.focusNode,
@@ -389,6 +390,7 @@ class _PasswordTextFormFieldState extends State<PasswordTextFormField> {
       onTap: widget.onTap,
       onTapAlwaysCalled: widget.onTapAlwaysCalled,
       onTapOutside: widget.onTapOutside,
+      onTapUpOutside: widget.onTapUpOutside,
       onEditingComplete: widget.onEditingComplete,
       onFieldSubmitted: widget.onFieldSubmitted,
       onSaved: widget.onSaved,
@@ -429,6 +431,7 @@ class _PasswordTextFormFieldState extends State<PasswordTextFormField> {
       clipBehavior: widget.clipBehavior,
       stylusHandwritingEnabled: widget.stylusHandwritingEnabled,
       canRequestFocus: widget.canRequestFocus,
+      hintLocales: widget.hintLocales,
     );
   }
 }
