@@ -1,8 +1,8 @@
 import 'dart:ui' as ui show BoxHeightStyle, BoxWidthStyle;
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:password_text_field/src/password_text_field.dart';
 
 /// A [FormField] that contains a [PasswordTextField].
