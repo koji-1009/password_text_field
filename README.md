@@ -2,6 +2,11 @@
 
 PasswordTextField is a TextField that manages the toggle of obscure.
 
+![PasswordTextFormField with the text obscured and visible](https://raw.githubusercontent.com/koji-1009/password_text_field/main/doc/images/password_text_field.png)
+
+`PasswordTextField` and `PasswordTextFormField` have almost the same API as `TextField` and `TextFormField`, so they can be replaced as is.
+The suffix icon toggles whether the text is obscured.
+
 ## How to use
 
 ### `TextField`(`PasswordTextField`)
@@ -13,22 +18,14 @@ class PasswordWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
+      spacing: 8,
       children: [
-        Text(
-          'TextField',
-          style: Theme.of(context).textTheme.titleLarge,
-        ),
-        const SizedBox(
-          height: 8,
-        ),
+        Text('TextField', style: Theme.of(context).textTheme.titleLarge),
         const PasswordTextField(
           decoration: InputDecoration(
             border: UnderlineInputBorder(),
             hintText: 'underline',
           ),
-        ),
-        const SizedBox(
-          height: 16,
         ),
         const PasswordTextField(
           decoration: InputDecoration(
@@ -43,6 +40,8 @@ class PasswordWidget extends StatelessWidget {
 ```
 
 ### `TextFormField`(`PasswordTextFormField`)
+
+![PasswordTextFormField showing a validation error](https://raw.githubusercontent.com/koji-1009/password_text_field/main/doc/images/password_text_form_field.png)
 
 ```dart
 class PasswordFormWidget extends StatefulWidget {
@@ -67,14 +66,9 @@ class _PasswordFormWidgetState extends State<PasswordFormWidget> {
     return Form(
       key: _formState,
       child: Column(
+        spacing: 8,
         children: [
-          Text(
-            'TextFormField',
-            style: Theme.of(context).textTheme.titleLarge,
-          ),
-          const SizedBox(
-            height: 8,
-          ),
+          Text('TextFormField', style: Theme.of(context).textTheme.titleLarge),
           PasswordTextFormField(
             controller: _textFormFieldController,
             validator: (value) {
@@ -84,9 +78,6 @@ class _PasswordFormWidgetState extends State<PasswordFormWidget> {
 
               return null;
             },
-          ),
-          const SizedBox(
-            height: 16,
           ),
           OutlinedButton(
             onPressed: () {
@@ -111,3 +102,16 @@ class _PasswordFormWidgetState extends State<PasswordFormWidget> {
   }
 }
 ```
+
+## Properties
+
+In addition to the properties of `TextField` / `TextFormField`, both widgets have the following properties.
+
+| Property           | Type         | Default                  | Description                                     |
+| ------------------ | ------------ | ------------------------ | ----------------------------------------------- |
+| `visibleIcon`      | `IconData`   | `Icons.visibility`       | Icon shown while the text is visible.           |
+| `inVisibleIcon`    | `IconData`   | `Icons.visibility_off`   | Icon shown while the text is obscured.          |
+| `initialObscurity` | `bool`       | `false`                  | Whether the text is obscured at first.          |
+| `iconPadding`      | `EdgeInsets` | `EdgeInsets.zero`        | Padding around the icon.                        |
+
+The suffix icon is set by the widget, so `decoration.suffixIcon` is replaced by the toggle icon.
