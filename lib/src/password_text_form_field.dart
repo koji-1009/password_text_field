@@ -102,7 +102,7 @@ class PasswordTextFormField extends StatefulWidget {
   final IconData inVisibleIcon;
 
   /// The obscure feature is enabled by default.
-  /// Default is [false].
+  /// Default is `false`.
   final bool initialObscurity;
 
   /// Padding around the icon.
@@ -118,97 +118,97 @@ class PasswordTextFormField extends StatefulWidget {
   /// see [TextFormField.initialValue]
   final String? initialValue;
 
-  /// see [TextFormField.focusNode]
+  /// see [TextField.focusNode]
   final FocusNode? focusNode;
 
   /// see [TextFormField.forceErrorText]
   final String? forceErrorText;
 
-  /// see [TextFormField.decoration]
+  /// see [TextField.decoration]
   final InputDecoration decoration;
 
-  /// see [TextFormField.keyboardType]
+  /// see [TextField.keyboardType]
   final TextInputType? keyboardType;
 
-  /// see [TextFormField.textCapitalization]
+  /// see [TextField.textCapitalization]
   final TextCapitalization textCapitalization;
 
-  /// see [TextFormField.textInputAction]
+  /// see [TextField.textInputAction]
   final TextInputAction? textInputAction;
 
-  /// see [TextFormField.style]
+  /// see [TextField.style]
   final TextStyle? style;
 
-  /// see [TextFormField.strutStyle]
+  /// see [TextField.strutStyle]
   final StrutStyle? strutStyle;
 
-  /// see [TextFormField.textDirection]
+  /// see [TextField.textDirection]
   final TextDirection? textDirection;
 
-  /// see [TextFormField.textAlign]
+  /// see [TextField.textAlign]
   final TextAlign textAlign;
 
-  /// see [TextFormField.textAlignVertical]
+  /// see [TextField.textAlignVertical]
   final TextAlignVertical? textAlignVertical;
 
-  /// see [TextFormField.autofocus]
+  /// see [TextField.autofocus]
   final bool autofocus;
 
-  /// see [TextFormField.readOnly]
+  /// see [TextField.readOnly]
   final bool readOnly;
 
-  /// see [TextFormField.showCursor]
+  /// see [TextField.showCursor]
   final bool? showCursor;
 
-  /// see [TextFormField.obscuringCharacter]
+  /// see [TextField.obscuringCharacter]
   final String obscuringCharacter;
 
-  /// see [TextFormField.autocorrect]
+  /// see [TextField.autocorrect]
   final bool autocorrect;
 
-  /// see [TextFormField.smartDashesType]
+  /// see [TextField.smartDashesType]
   final SmartDashesType? smartDashesType;
 
-  /// see [TextFormField.smartQuotesType]
+  /// see [TextField.smartQuotesType]
   final SmartQuotesType? smartQuotesType;
 
-  /// see [TextFormField.enableSuggestions]
+  /// see [TextField.enableSuggestions]
   final bool enableSuggestions;
 
-  /// see [TextFormField.maxLengthEnforcement]
+  /// see [TextField.maxLengthEnforcement]
   final MaxLengthEnforcement? maxLengthEnforcement;
 
-  /// see [TextFormField.maxLines]
+  /// see [TextField.maxLines]
   final int? maxLines;
 
-  /// see [TextFormField.minLines]
+  /// see [TextField.minLines]
   final int? minLines;
 
-  /// see [TextFormField.expands]
+  /// see [TextField.expands]
   final bool expands;
 
-  /// see [TextFormField.maxLength]
+  /// see [TextField.maxLength]
   final int? maxLength;
 
   /// see [TextFormField.onChanged]
   final ValueChanged<String>? onChanged;
 
-  /// see [TextFormField.onTap]
+  /// see [TextField.onTap]
   final GestureTapCallback? onTap;
 
-  /// see [TextFormField.onTapAlwaysCalled]
+  /// see [TextField.onTapAlwaysCalled]
   final bool onTapAlwaysCalled;
 
-  /// see [TextFormField.onTapOutside]
+  /// see [TextField.onTapOutside]
   final TapRegionCallback? onTapOutside;
 
-  /// see [TextFormField.onTapUpOutside]
+  /// see [TextField.onTapUpOutside]
   final TapRegionUpCallback? onTapUpOutside;
 
-  /// see [TextFormField.onEditingComplete]
+  /// see [TextField.onEditingComplete]
   final VoidCallback? onEditingComplete;
 
-  /// see [TextFormField.onFieldSubmitted]
+  /// see [TextField.onSubmitted]
   final ValueChanged<String>? onFieldSubmitted;
 
   /// see [TextFormField.onSaved]
@@ -220,112 +220,112 @@ class PasswordTextFormField extends StatefulWidget {
   /// see [TextFormField.errorBuilder]
   final FormFieldErrorBuilder? errorBuilder;
 
-  /// see [TextFormField.inputFormatters]
+  /// see [TextField.inputFormatters]
   final List<TextInputFormatter>? inputFormatters;
 
   /// see [TextFormField.enabled]
   final bool? enabled;
 
-  /// see [TextFormField.ignorePointers]
+  /// see [TextField.ignorePointers]
   final bool? ignorePointers;
 
-  /// see [TextFormField.cursorWidth]
+  /// see [TextField.cursorWidth]
   final double cursorWidth;
 
-  /// see [TextFormField.cursorHeight]
+  /// see [TextField.cursorHeight]
   final double? cursorHeight;
 
-  /// see [TextFormField.cursorRadius]
+  /// see [TextField.cursorRadius]
   final Radius? cursorRadius;
 
-  /// see [TextFormField.cursorColor]
+  /// see [TextField.cursorColor]
   final Color? cursorColor;
 
-  /// see [TextFormField.cursorErrorColor]
+  /// see [TextField.cursorErrorColor]
   final Color? cursorErrorColor;
 
-  /// see [TextFormField.keyboardAppearance]
+  /// see [TextField.keyboardAppearance]
   final Brightness? keyboardAppearance;
 
-  /// see [TextFormField.scrollPadding]
+  /// see [TextField.scrollPadding]
   final EdgeInsets scrollPadding;
 
-  /// see [TextFormField.enableInteractiveSelection]
+  /// see [TextField.enableInteractiveSelection]
   final bool? enableInteractiveSelection;
 
-  /// see [TextFormField.selectAllOnFocus]
+  /// see [TextField.selectAllOnFocus]
   final bool? selectAllOnFocus;
 
-  /// see [TextFormField.selectionControls]
+  /// see [TextField.selectionControls]
   final TextSelectionControls? selectionControls;
 
-  /// see [TextFormField.buildCounter]
+  /// see [TextField.buildCounter]
   final InputCounterWidgetBuilder? buildCounter;
 
-  /// see [TextFormField.scrollPhysics]
+  /// see [TextField.scrollPhysics]
   final ScrollPhysics? scrollPhysics;
 
-  /// see [TextFormField.autofillHints]
+  /// see [TextField.autofillHints]
   final Iterable<String>? autofillHints;
 
   /// see [TextFormField.autovalidateMode]
   final AutovalidateMode? autovalidateMode;
 
-  /// see [TextFormField.scrollController]
+  /// see [TextField.scrollController]
   final ScrollController? scrollController;
 
   /// see [TextFormField.restorationId]
   final String? restorationId;
 
-  /// see [TextFormField.enableIMEPersonalizedLearning]
+  /// see [TextField.enableIMEPersonalizedLearning]
   final bool enableIMEPersonalizedLearning;
 
-  /// see [TextFormField.mouseCursor]
+  /// see [TextField.mouseCursor]
   final MouseCursor? mouseCursor;
 
-  /// see [TextFormField.contextMenuBuilder]
+  /// see [TextField.contextMenuBuilder]
   final EditableTextContextMenuBuilder? contextMenuBuilder;
 
-  /// see [TextFormField.spellCheckConfiguration]
+  /// see [TextField.spellCheckConfiguration]
   final SpellCheckConfiguration? spellCheckConfiguration;
 
-  /// see [TextFormField.magnifierConfiguration]
+  /// see [TextField.magnifierConfiguration]
   final TextMagnifierConfiguration? magnifierConfiguration;
 
-  /// see [TextFormField.undoController]
+  /// see [TextField.undoController]
   final UndoHistoryController? undoController;
 
-  /// see [TextFormField.onAppPrivateCommand]
+  /// see [TextField.onAppPrivateCommand]
   final AppPrivateCommandCallback? onAppPrivateCommand;
 
-  /// see [TextFormField.cursorOpacityAnimates]
+  /// see [TextField.cursorOpacityAnimates]
   final bool? cursorOpacityAnimates;
 
-  /// see [TextFormField.selectionHeightStyle]
+  /// see [TextField.selectionHeightStyle]
   final ui.BoxHeightStyle? selectionHeightStyle;
 
-  /// see [TextFormField.selectionWidthStyle]
+  /// see [TextField.selectionWidthStyle]
   final ui.BoxWidthStyle? selectionWidthStyle;
 
-  /// see [TextFormField.dragStartBehavior]
+  /// see [TextField.dragStartBehavior]
   final DragStartBehavior dragStartBehavior;
 
-  /// see [TextFormField.contentInsertionConfiguration]
+  /// see [TextField.contentInsertionConfiguration]
   final ContentInsertionConfiguration? contentInsertionConfiguration;
 
-  /// see [TextFormField.statesController]
+  /// see [TextField.statesController]
   final WidgetStatesController? statesController;
 
-  /// see [TextFormField.clipBehavior]
+  /// see [TextField.clipBehavior]
   final Clip clipBehavior;
 
-  /// see [TextFormField.stylusHandwritingEnabled]
+  /// see [TextField.stylusHandwritingEnabled]
   final bool stylusHandwritingEnabled;
 
-  /// see [TextFormField.canRequestFocus]
+  /// see [TextField.canRequestFocus]
   final bool canRequestFocus;
 
-  /// see [TextFormField.hintLocales]
+  /// see [TextField.hintLocales]
   final List<Locale>? hintLocales;
 
   static Widget _defaultContextMenuBuilder(

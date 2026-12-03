@@ -4,11 +4,9 @@ import 'package:password_text_field/password_text_field.dart';
 
 void main() {
   group('PasswordTextField', () {
-    testWidgets('should render with initial obscurity', (
-      WidgetTester tester,
-    ) async {
+    testWidgets('should render with initial obscurity', (tester) async {
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(body: PasswordTextField(initialObscurity: true)),
         ),
       );
@@ -21,11 +19,9 @@ void main() {
       expect(find.byIcon(Icons.visibility_off), findsOneWidget);
     });
 
-    testWidgets('should toggle obscurity when icon is tapped', (
-      WidgetTester tester,
-    ) async {
+    testWidgets('should toggle obscurity when icon is tapped', (tester) async {
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(body: PasswordTextField(initialObscurity: true)),
         ),
       );
@@ -51,9 +47,9 @@ void main() {
       expect(find.byIcon(Icons.visibility), findsNothing);
     });
 
-    testWidgets('should use custom icons', (WidgetTester tester) async {
+    testWidgets('should use custom icons', (tester) async {
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(
             body: PasswordTextField(
               initialObscurity: true,
@@ -77,12 +73,10 @@ void main() {
       expect(find.byIcon(Icons.lock_open), findsOneWidget);
     });
 
-    testWidgets('should pass through TextField properties', (
-      WidgetTester tester,
-    ) async {
+    testWidgets('should pass through TextField properties', (tester) async {
       final controller = TextEditingController();
-      bool onChangedCalled = false;
-      String changedValue = '';
+      var onChangedCalled = false;
+      var changedValue = '';
 
       await tester.pumpWidget(
         MaterialApp(
@@ -115,9 +109,9 @@ void main() {
 
     testWidgets(
       'should start with text visible when initialObscurity is false',
-      (WidgetTester tester) async {
+      (tester) async {
         await tester.pumpWidget(
-          MaterialApp(
+          const MaterialApp(
             home: Scaffold(body: PasswordTextField(initialObscurity: false)),
           ),
         );
@@ -128,11 +122,9 @@ void main() {
       },
     );
 
-    testWidgets('should handle onSubmitted callback', (
-      WidgetTester tester,
-    ) async {
-      bool onSubmittedCalled = false;
-      String submittedValue = '';
+    testWidgets('should handle onSubmitted callback', (tester) async {
+      var onSubmittedCalled = false;
+      var submittedValue = '';
 
       await tester.pumpWidget(
         MaterialApp(
@@ -155,7 +147,7 @@ void main() {
       expect(submittedValue, 'test password');
     });
 
-    testWidgets('should handle focus changes', (WidgetTester tester) async {
+    testWidgets('should handle focus changes', (tester) async {
       final focusNode = FocusNode();
 
       await tester.pumpWidget(
@@ -173,13 +165,11 @@ void main() {
       expect(focusNode.hasFocus, true);
     });
 
-    testWidgets('should apply iconPadding correctly', (
-      WidgetTester tester,
-    ) async {
+    testWidgets('should apply iconPadding correctly', (tester) async {
       const customPadding = EdgeInsets.all(16.0);
 
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(
             body: PasswordTextField(
               initialObscurity: true,
@@ -198,7 +188,7 @@ void main() {
     });
 
     testWidgets('should preserve existing decoration properties', (
-      WidgetTester tester,
+      tester,
     ) async {
       const originalDecoration = InputDecoration(
         labelText: 'Password',
@@ -209,7 +199,7 @@ void main() {
       );
 
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(
             body: PasswordTextField(
               decoration: originalDecoration,
@@ -230,12 +220,12 @@ void main() {
     });
 
     testWidgets('should handle existing suffixIcon in decoration', (
-      WidgetTester tester,
+      tester,
     ) async {
       const originalDecoration = InputDecoration(suffixIcon: Icon(Icons.clear));
 
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(
             body: PasswordTextField(
               decoration: originalDecoration,
@@ -250,11 +240,9 @@ void main() {
       expect(find.byIcon(Icons.clear), findsNothing);
     });
 
-    testWidgets('should maintain state during widget updates', (
-      WidgetTester tester,
-    ) async {
+    testWidgets('should maintain state during widget updates', (tester) async {
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(
             body: PasswordTextField(
               initialObscurity: true,
@@ -271,7 +259,7 @@ void main() {
 
       // Update widget with different icons
       await tester.pumpWidget(
-        MaterialApp(
+        const MaterialApp(
           home: Scaffold(
             body: PasswordTextField(
               initialObscurity: true,
