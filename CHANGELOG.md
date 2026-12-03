@@ -5,6 +5,9 @@
   * Under a `MaterialApp` from `package:flutter/material.dart`, `PasswordTextField` and `PasswordTextFormField` throw `No Material widget found`
 * Flutter 3.50.0
 * Dart 3.14.0
+* Fix `PasswordTextFormField` not passing `groupId`, `onTapUpOutside` and `hintLocales` to `TextFormField`
+* Enable stricter lint rules
+* Update README with screenshots
 
 ## 3.1.0
 
