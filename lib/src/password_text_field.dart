@@ -102,7 +102,7 @@ class PasswordTextField extends StatefulWidget {
 
   /// The obscure feature is enabled by default.
   ///
-  /// Default is [false].
+  /// Default is `false`.
   final bool initialObscurity;
 
   /// see [TextField.magnifierConfiguration]
